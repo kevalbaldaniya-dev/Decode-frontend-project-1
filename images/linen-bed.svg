@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-labelledby="title desc">
+  <title id="title">Harbor linen bed</title>
+  <desc id="desc">A linen bed with pillows and simple bedside tables.</desc>
+  <rect width="760" height="420" fill="#f7e7d1"/>
+  <path d="M0 305h760v115H0z" fill="#c99560"/>
+  <rect x="166" y="126" width="428" height="132" rx="34" fill="#9b6042"/>
+  <rect x="196" y="90" width="150" height="118" rx="28" fill="#fff6e8"/>
+  <rect x="366" y="90" width="150" height="118" rx="28" fill="#fff6e8"/>
+  <rect x="132" y="212" width="496" height="120" rx="32" fill="#c9825a"/>
+  <path d="M154 246c120 34 286 36 452 0v76H154z" fill="#f2d7bd"/>
+  <rect x="104" y="244" width="66" height="86" rx="18" fill="#7d5039"/>
+  <rect x="590" y="244" width="66" height="86" rx="18" fill="#7d5039"/>
+  <circle cx="137" cy="284" r="5" fill="#f4d09f"/>
+  <circle cx="623" cy="284" r="5" fill="#f4d09f"/>
+  <path d="M164 332l-22 42M594 332l22 42" stroke="#5d3c2c" stroke-width="14" stroke-linecap="round"/>
+  <ellipse cx="380" cy="354" rx="250" ry="20" fill="#5d3c2c" opacity=".16"/>
+</svg>

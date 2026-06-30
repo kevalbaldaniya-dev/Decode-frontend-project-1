@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-labelledby="title desc">
+  <title id="title">Drift coffee table</title>
+  <desc id="desc">An oval wood coffee table with books and a vase.</desc>
+  <rect width="560" height="420" fill="#f6e4ce"/>
+  <path d="M0 300h560v120H0z" fill="#cf955f"/>
+  <ellipse cx="280" cy="224" rx="180" ry="72" fill="#b56f4c"/>
+  <ellipse cx="280" cy="206" rx="172" ry="62" fill="#d49b64"/>
+  <rect x="176" y="194" width="92" height="20" rx="10" fill="#fff6e8"/>
+  <rect x="186" y="170" width="92" height="20" rx="10" fill="#6f8d63"/>
+  <rect x="324" y="156" width="34" height="52" rx="12" fill="#7d5039"/>
+  <path d="M341 156c-23-30-23-69 3-94 26 25 28 65-3 94Z" fill="#789b6a"/>
+  <path d="M354 158c21-38 55-56 92-45-10 37-47 56-92 45Z" fill="#87a573"/>
+  <rect x="204" y="266" width="22" height="82" rx="11" fill="#5d3c2c"/>
+  <rect x="344" y="264" width="22" height="84" rx="11" fill="#5d3c2c"/>
+  <ellipse cx="280" cy="352" rx="145" ry="20" fill="#5d3c2c" opacity=".18"/>
+</svg>

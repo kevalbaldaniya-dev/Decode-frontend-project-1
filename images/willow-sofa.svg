@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" role="img" aria-labelledby="title desc">
+  <title id="title">Willow modular sofa</title>
+  <desc id="desc">A cream modular sofa in a warm showroom corner.</desc>
+  <rect width="760" height="500" fill="#f6e6d0"/>
+  <path d="M0 350h760v150H0z" fill="#d2a06b"/>
+  <circle cx="655" cy="108" r="70" fill="#f1cfa6"/>
+  <g opacity=".25" stroke="#9b6042" stroke-width="5">
+    <path d="M80 387h610M120 426h540M174 462h410"/>
+  </g>
+  <g>
+    <rect x="120" y="182" width="520" height="132" rx="44" fill="#6a4431"/>
+    <rect x="160" y="125" width="170" height="136" rx="36" fill="#f3dfc5"/>
+    <rect x="346" y="125" width="170" height="136" rx="36" fill="#f3dfc5"/>
+    <rect x="93" y="260" width="574" height="116" rx="46" fill="#c9825a"/>
+    <rect x="138" y="227" width="172" height="70" rx="20" fill="#fff8ec"/>
+    <rect x="356" y="227" width="150" height="70" rx="20" fill="#fff8ec"/>
+    <rect x="145" y="352" width="438" height="34" rx="17" fill="#5d3c2c"/>
+  </g>
+  <path d="M92 138c-24-32-21-72 7-98 26 26 28 68-7 98Z" fill="#789b6a"/>
+  <path d="M112 145c20-42 54-58 91-45-12 38-48 55-91 45Z" fill="#87a573"/>
+  <rect x="72" y="148" width="72" height="44" rx="15" fill="#b56f4c"/>
+</svg>

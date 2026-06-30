@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-labelledby="title desc">
+  <title id="title">Cane media console</title>
+  <desc id="desc">A low oak media console with cane doors.</desc>
+  <rect width="560" height="420" fill="#f5e3cc"/>
+  <path d="M0 302h560v118H0z" fill="#c9905c"/>
+  <rect x="92" y="164" width="376" height="138" rx="28" fill="#b56f4c"/>
+  <rect x="122" y="193" width="130" height="80" rx="16" fill="#e9c695"/>
+  <rect x="274" y="193" width="164" height="80" rx="16" fill="#e9c695"/>
+  <g stroke="#9a623c" stroke-width="5" opacity=".55">
+    <path d="M132 202l110 62M242 202l-110 62M286 202l140 62M426 202l-140 62"/>
+  </g>
+  <circle cx="264" cy="233" r="6" fill="#5d3c2c"/>
+  <circle cx="448" cy="233" r="6" fill="#5d3c2c"/>
+  <path d="M134 302l-18 48M426 302l18 48" stroke="#5d3c2c" stroke-width="12" stroke-linecap="round"/>
+  <g>
+    <rect x="130" y="120" width="76" height="34" rx="17" fill="#fff6e8"/>
+    <rect x="326" y="120" width="90" height="34" rx="17" fill="#7d5039"/>
+    <path d="M240 146c-22-29-21-66 5-89 24 24 26 62-5 89Z" fill="#789b6a"/>
+    <path d="M257 148c20-39 53-57 91-46-10 38-46 57-91 46Z" fill="#87a573"/>
+  </g>
+</svg>

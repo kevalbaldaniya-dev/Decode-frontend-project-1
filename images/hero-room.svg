@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-labelledby="title desc">
+  <title id="title">Warm living room furniture scene</title>
+  <desc id="desc">A living room with sofa, chair, plants, table, shelves, and morning light.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff8ec"/>
+      <stop offset="1" stop-color="#ead4b9"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" x2="1">
+      <stop offset="0" stop-color="#d7aa79"/>
+      <stop offset="1" stop-color="#a66b3d"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#5d3c2c" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="900" height="650" rx="34" fill="url(#wall)"/>
+  <path d="M0 470h900v146c0 19-15 34-34 34H34c-19 0-34-15-34-34V470Z" fill="url(#floor)"/>
+  <path d="M74 502h754M116 546h674M166 592h560" stroke="#8b5631" stroke-width="4" opacity=".28"/>
+  <rect x="78" y="74" width="242" height="250" rx="24" fill="#fffaf3" stroke="#d9b994" stroke-width="10"/>
+  <path d="M199 78v238M83 198h232" stroke="#d9b994" stroke-width="8"/>
+  <path d="M106 112c56 32 112 28 176 0" fill="none" stroke="#f3d2a9" stroke-width="12" opacity=".75"/>
+  <rect x="586" y="102" width="190" height="270" rx="22" fill="#f1dcc3" stroke="#c89b6f" stroke-width="9"/>
+  <rect x="614" y="136" width="134" height="28" rx="14" fill="#b56f4c"/>
+  <rect x="624" y="193" width="112" height="18" rx="9" fill="#8d5a38" opacity=".55"/>
+  <rect x="624" y="236" width="112" height="18" rx="9" fill="#8d5a38" opacity=".55"/>
+  <rect x="624" y="279" width="112" height="18" rx="9" fill="#8d5a38" opacity=".55"/>
+  <g filter="url(#softShadow)">
+    <rect x="210" y="316" width="390" height="132" rx="42" fill="#6f4633"/>
+    <rect x="248" y="265" width="136" height="126" rx="34" fill="#c9825a"/>
+    <rect x="402" y="265" width="136" height="126" rx="34" fill="#c9825a"/>
+    <rect x="176" y="382" width="462" height="96" rx="42" fill="#9b6042"/>
+    <rect x="225" y="344" width="138" height="64" rx="18" fill="#f0d8bf"/>
+    <rect x="412" y="344" width="120" height="64" rx="18" fill="#f0d8bf"/>
+    <rect x="226" y="462" width="370" height="34" rx="17" fill="#5d3c2c"/>
+  </g>
+  <g filter="url(#softShadow)">
+    <circle cx="695" cy="408" r="63" fill="#cf8b61"/>
+    <rect x="650" y="390" width="96" height="98" rx="34" fill="#7d5039"/>
+    <path d="M648 478l-30 66M744 478l42 66" stroke="#5d3c2c" stroke-width="16" stroke-linecap="round"/>
+  </g>
+  <ellipse cx="435" cy="522" rx="150" ry="34" fill="#5d3c2c" opacity=".18"/>
+  <rect x="342" y="458" width="188" height="42" rx="21" fill="#6b432e"/>
+  <ellipse cx="436" cy="456" rx="108" ry="34" fill="#c38a58"/>
+  <rect x="415" y="482" width="18" height="66" rx="9" fill="#6b432e"/>
+  <rect x="487" y="476" width="18" height="60" rx="9" fill="#6b432e"/>
+  <g>
+    <rect x="92" y="366" width="40" height="118" rx="20" fill="#6c4731"/>
+    <path d="M112 368C75 320 69 267 96 226c38 31 49 79 16 142Z" fill="#6f8d63"/>
+    <path d="M123 365c22-54 65-84 114-72-10 50-51 82-114 72Z" fill="#87a573"/>
+    <path d="M102 367c-50-25-74-63-67-108 47 8 76 45 67 108Z" fill="#789b6a"/>
+    <rect x="74" y="478" width="80" height="42" rx="15" fill="#b56f4c"/>
+  </g>
+  <g>
+    <path d="M788 260v214" stroke="#5d3c2c" stroke-width="12" stroke-linecap="round"/>
+    <path d="M746 260h84l-20 78h-44Z" fill="#f4d09f"/>
+    <ellipse cx="788" cy="476" rx="52" ry="14" fill="#5d3c2c" opacity=".22"/>
+  </g>
+</svg>
